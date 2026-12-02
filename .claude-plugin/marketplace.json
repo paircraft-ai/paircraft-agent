@@ -1,0 +1,18 @@
+{
+  "name": "paircraft",
+  "owner": {
+    "name": "Paircraft",
+    "url": "https://paircraft.ai"
+  },
+  "metadata": {
+    "description": "Paircraft's plugin for Claude Code and Codex."
+  },
+  "plugins": [
+    {
+      "name": "paircraft",
+      "source": "./",
+      "description": "Author assessments, invite candidates, review interviews and record decisions in Paircraft.",
+      "category": "productivity"
+    }
+  ]
+}

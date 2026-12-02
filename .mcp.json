@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "paircraft": {
+      "type": "http",
+      "url": "https://paircraft.ai/mcp"
+    }
+  }
+}

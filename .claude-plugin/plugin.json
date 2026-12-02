@@ -1,0 +1,19 @@
+{
+  "name": "paircraft",
+  "displayName": "Paircraft",
+  "version": "1.0.0",
+  "description": "Author AI-assisted coding assessments, invite candidates, read interview reviews, ask the reviewer follow-up questions and record hiring decisions in Paircraft.",
+  "author": {
+    "name": "Paircraft",
+    "url": "https://paircraft.ai"
+  },
+  "homepage": "https://paircraft.ai/docs/agents/",
+  "repository": "https://github.com/paircraft-ai/paircraft-agent",
+  "license": "MIT",
+  "keywords": ["hiring", "recruiting", "interviews", "assessments", "technical-interviews", "ai-skills", "mcp"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://paircraft.ai/docs/agents/",
+  "supportUrl": "https://paircraft.ai/contact/",
+  "privacyPolicyUrl": "https://paircraft.ai/privacy/",
+  "termsOfServiceUrl": "https://paircraft.ai/terms/"
+}
