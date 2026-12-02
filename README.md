@@ -43,6 +43,10 @@ In Claude, add `https://paircraft.ai/mcp` as a custom connector. In ChatGPT, add
 
 When you sign in, you choose one workspace and **Read only** or **Read and act**. A connection never has more access than your role. Agents can't take interviews, manage your team or billing, or delete candidates. Revoke a connection anytime in Paircraft under **Settings → Connected apps**.
 
+## AI models and hiring decisions
+
+Paircraft's own AI models, not your agent, write interview scores and the reviewer's answers. Paircraft runs these models through the providers listed in its [privacy policy](https://paircraft.ai/privacy/), depending on the workspace's model settings. Scores and reviewer answers are evidence for the hiring team. A person reviews the work and records each hiring decision, in Paircraft or by approving it in their AI app. Paircraft never advances or rejects a candidate on its own, and candidates are told before they start that the hiring team may use AI to evaluate their work.
+
 ## Privacy, support and security
 
 Paircraft sends your AI app the data its tools request, such as candidate details, reviews and evidence. The app's provider handles it under its own terms. See the [privacy policy](https://paircraft.ai/privacy/) and [terms](https://paircraft.ai/terms/).
